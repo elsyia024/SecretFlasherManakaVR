@@ -1,0 +1,25 @@
+# Build artifacts
+bin/
+obj/
+release/
+dist/
+*.pdb
+*.user
+*.suo
+*.log
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Never commit game files or user saves
+Game/
+*_Data/
+BepInEx/
+dotnet/
+*.unity3d
+*.es3
