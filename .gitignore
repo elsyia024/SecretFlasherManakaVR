@@ -17,9 +17,9 @@ Desktop.ini
 .DS_Store
 
 # Never commit game files or user saves
-Game/
-*_Data/
-BepInEx/
-dotnet/
+/Game/
+/*_Data/
+/BepInEx/
+/dotnet/
 *.unity3d
 *.es3
